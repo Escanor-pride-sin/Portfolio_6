@@ -227,6 +227,7 @@ html.fx-static *,html.fx-static *::before{animation:none!important}
   .info{position:static;inset:auto;border-radius:0 0 18px 18px;border-top:1px solid var(--line);animation:none}
   .pcard{height:auto}
 }
+.pcard{position:relative}
 @media(max-width:640px){
   .book:not(.book-on){grid-template-columns:1fr}
   .bar{padding:.35rem .4rem .35rem .5rem}
