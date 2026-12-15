@@ -1,0 +1,3 @@
+(function(){var d=document.documentElement,n=navigator,m=function(q){return matchMedia(q).matches};
+var slow=m('(prefers-reduced-motion: reduce)')||m('(pointer: coarse)')||m('(hover: none)')||innerWidth<=800||(n.connection&&n.connection.saveData)||(n.deviceMemory&&n.deviceMemory<4)||(n.hardwareConcurrency&&n.hardwareConcurrency<4);
+d.classList.add(slow?'fx-static':'fx-on');if(!slow&&/Chrome\//.test(n.userAgent))d.classList.add('fx-lg');})();
